@@ -1,0 +1,13 @@
+{
+  "name": "uploader-preview-reproduction",
+  "private": true,
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "react": "18.2.0",
+    "react-test-renderer": "18.2.0",
+    "typescript": "4.9.5"
+  }
+}
